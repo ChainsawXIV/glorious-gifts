@@ -124,7 +124,7 @@
 								<span class="type"><b>Type:</b> ${subset[e].Type}</span> • 
 								<span class="cost"><b>Cost:</b> ${subset[e].Cost}</span>								
 							</div>
-							<div class="keywords"><b>Keywords:</b> ${subset[e].Keywords}</div>
+							<div class="keywords"><b>Keywords:</b> ${subset[e].Keywords ? subset[e].Keywords : "None"}</div>
 							<div class="effects">${subset[e].Effects}</div>
 						</div>
 					`;
